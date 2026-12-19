@@ -352,18 +352,18 @@ html {
   27.696% {
     width: 0;
     border-right-color: #528bff;
-    animation-timing-function: steps(27, end);
+    animation-timing-function: steps(36, end);
   }
-  30.695% {
-    width: 27ch;
+  31.694% {
+    width: 36ch;
     border-right-color: #528bff;
   }
-  31.038% {
-    width: 27ch;
+  32.037% {
+    width: 36ch;
     border-right-color: transparent;
   }
   94.75% {
-    width: 27ch;
+    width: 36ch;
     border-right-color: transparent;
   }
   94.79% {
@@ -380,25 +380,25 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  31.056% {
+  32.055% {
     width: 0;
     border-right-color: transparent;
   }
-  31.058% {
+  32.057% {
     width: 0;
     border-right-color: #528bff;
-    animation-timing-function: steps(1, end);
+    animation-timing-function: steps(28, end);
   }
-  31.361% {
-    width: 1ch;
+  35.167% {
+    width: 28ch;
     border-right-color: #528bff;
   }
-  31.704% {
-    width: 1ch;
+  35.51% {
+    width: 28ch;
     border-right-color: transparent;
   }
   94.75% {
-    width: 1ch;
+    width: 28ch;
     border-right-color: transparent;
   }
   94.79% {
@@ -415,25 +415,25 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  31.723% {
+  35.528% {
     width: 0;
     border-right-color: transparent;
   }
-  31.725% {
+  35.53% {
     width: 0;
     border-right-color: #528bff;
-    animation-timing-function: steps(1, end);
+    animation-timing-function: steps(35, end);
   }
-  32.027% {
-    width: 1ch;
+  39.417% {
+    width: 35ch;
     border-right-color: #528bff;
   }
-  32.371% {
-    width: 1ch;
+  39.76% {
+    width: 35ch;
     border-right-color: transparent;
   }
   94.75% {
-    width: 1ch;
+    width: 35ch;
     border-right-color: transparent;
   }
   94.79% {
@@ -450,25 +450,25 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  32.389% {
+  39.778% {
     width: 0;
     border-right-color: transparent;
   }
-  32.391% {
+  39.78% {
     width: 0;
     border-right-color: #528bff;
-    animation-timing-function: steps(18, end);
+    animation-timing-function: steps(1, end);
   }
-  34.39% {
-    width: 18ch;
+  40.083% {
+    width: 1ch;
     border-right-color: #528bff;
   }
-  34.733% {
-    width: 18ch;
+  40.426% {
+    width: 1ch;
     border-right-color: transparent;
   }
   94.75% {
-    width: 18ch;
+    width: 1ch;
     border-right-color: transparent;
   }
   94.79% {
@@ -485,25 +485,25 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  34.752% {
+  40.445% {
     width: 0;
     border-right-color: transparent;
   }
-  34.754% {
+  40.447% {
     width: 0;
     border-right-color: #528bff;
-    animation-timing-function: steps(34, end);
+    animation-timing-function: steps(1, end);
   }
-  38.53% {
-    width: 34ch;
+  40.749% {
+    width: 1ch;
     border-right-color: #528bff;
   }
-  38.873% {
-    width: 34ch;
+  41.093% {
+    width: 1ch;
     border-right-color: transparent;
   }
   94.75% {
-    width: 34ch;
+    width: 1ch;
     border-right-color: transparent;
   }
   94.79% {
@@ -520,25 +520,25 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  38.891% {
+  41.111% {
     width: 0;
     border-right-color: transparent;
   }
-  38.893% {
+  41.113% {
     width: 0;
     border-right-color: #528bff;
-    animation-timing-function: steps(1, end);
+    animation-timing-function: steps(24, end);
   }
-  39.196% {
-    width: 1ch;
+  43.779% {
+    width: 24ch;
     border-right-color: #528bff;
   }
-  39.54% {
-    width: 1ch;
+  44.122% {
+    width: 24ch;
     border-right-color: transparent;
   }
   94.75% {
-    width: 1ch;
+    width: 24ch;
     border-right-color: transparent;
   }
   94.79% {
@@ -555,25 +555,25 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  39.558% {
+  44.141% {
     width: 0;
     border-right-color: transparent;
   }
-  39.56% {
+  44.143% {
     width: 0;
     border-right-color: #528bff;
-    animation-timing-function: steps(1, end);
+    animation-timing-function: steps(32, end);
   }
-  39.863% {
-    width: 1ch;
+  47.696% {
+    width: 32ch;
     border-right-color: #528bff;
   }
-  40.206% {
-    width: 1ch;
+  48.039% {
+    width: 32ch;
     border-right-color: transparent;
   }
   94.75% {
-    width: 1ch;
+    width: 32ch;
     border-right-color: transparent;
   }
   94.79% {
@@ -590,25 +590,25 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  40.224% {
+  48.058% {
     width: 0;
     border-right-color: transparent;
   }
-  40.226% {
+  48.06% {
     width: 0;
     border-right-color: #528bff;
-    animation-timing-function: steps(14, end);
+    animation-timing-function: steps(33, end);
   }
-  41.781% {
-    width: 14ch;
+  51.725% {
+    width: 33ch;
     border-right-color: #528bff;
   }
-  42.124% {
-    width: 14ch;
+  52.068% {
+    width: 33ch;
     border-right-color: transparent;
   }
   94.75% {
-    width: 14ch;
+    width: 33ch;
     border-right-color: transparent;
   }
   94.79% {
@@ -625,25 +625,25 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  42.143% {
+  52.087% {
     width: 0;
     border-right-color: transparent;
   }
-  42.145% {
+  52.089% {
     width: 0;
     border-right-color: #528bff;
-    animation-timing-function: steps(26, end);
+    animation-timing-function: steps(31, end);
   }
-  45.032% {
-    width: 26ch;
+  55.531% {
+    width: 31ch;
     border-right-color: #528bff;
   }
-  45.376% {
-    width: 26ch;
+  55.874% {
+    width: 31ch;
     border-right-color: transparent;
   }
   94.75% {
-    width: 26ch;
+    width: 31ch;
     border-right-color: transparent;
   }
   94.79% {
@@ -660,20 +660,20 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  45.394% {
+  55.892% {
     width: 0;
     border-right-color: transparent;
   }
-  45.396% {
+  55.894% {
     width: 0;
     border-right-color: #528bff;
     animation-timing-function: steps(1, end);
   }
-  45.699% {
+  56.197% {
     width: 1ch;
     border-right-color: #528bff;
   }
-  46.042% {
+  56.54% {
     width: 1ch;
     border-right-color: transparent;
   }
@@ -695,20 +695,20 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  46.06% {
+  56.558% {
     width: 0;
     border-right-color: transparent;
   }
-  46.062% {
+  56.56% {
     width: 0;
     border-right-color: #528bff;
     animation-timing-function: steps(1, end);
   }
-  46.365% {
+  56.863% {
     width: 1ch;
     border-right-color: #528bff;
   }
-  46.708% {
+  57.206% {
     width: 1ch;
     border-right-color: transparent;
   }
@@ -730,20 +730,20 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  46.727% {
+  57.225% {
     width: 0;
     border-right-color: transparent;
   }
-  46.729% {
+  57.227% {
     width: 0;
     border-right-color: #528bff;
     animation-timing-function: steps(1, end);
   }
-  47.032% {
+  57.53% {
     width: 1ch;
     border-right-color: #528bff;
   }
-  47.375% {
+  57.873% {
     width: 1ch;
     border-right-color: transparent;
   }
@@ -765,20 +765,20 @@ html {
     width: 0;
     border-right-color: transparent;
   }
-  47.393% {
+  57.891% {
     width: 0;
     border-right-color: transparent;
   }
-  47.395% {
+  57.893% {
     width: 0;
     border-right-color: #528bff;
     animation-timing-function: steps(40, end);
   }
-  51.838% {
+  62.336% {
     width: 40ch;
     border-right-color: #528bff;
   }
-  52.181% {
+  62.679% {
     width: 40ch;
     border-right-color: transparent;
   }
@@ -819,10 +819,10 @@ html {
   0% {
     opacity: 0;
   }
-  52.181% {
+  62.679% {
     opacity: 0;
   }
-  52.221% {
+  62.719% {
     opacity: 1;
   }
   92.185% {
@@ -1243,12 +1243,12 @@ img {
     line-height: 20px !important;
   }
   .photo {
-    position: relative !important;
-    right: auto !important;
-    top: auto !important;
-    width: 132px !important;
-    height: 132px !important;
-    margin: -48px 12px 0 auto;
+    right: 0px !important;
+    top: -20px !important;
+    width: 116px !important;
+    height: 116px !important;
+    padding: 3px !important;
+    box-shadow: 0 0 0 4px rgba(122, 162, 255, 0.12) !important;
     z-index: 2;
   }
   .h1x {
@@ -1262,11 +1262,26 @@ img {
     font-size: 16px !important;
   }
   .pls {
-    gap: 8px !important;
+    flex-wrap: nowrap !important;
+    gap: 3px !important;
+    justify-content: flex-start !important;
   }
-  .pl {
-    font-size: 13px !important;
-    padding: 0 13px 0 34px !important;
+  .pls .pl {
+    min-height: 24px !important;
+    font-size: min(2.45vw, 10px) !important;
+    padding: 0 5px 0 19px !important;
+    margin-left: 7px !important;
+    letter-spacing: 0 !important;
+  }
+  .pls .pl > span:first-child {
+    left: -9px !important;
+    width: 26px !important;
+    height: 26px !important;
+    border-width: 2px !important;
+  }
+  .pls .pl > span:first-child img {
+    max-width: 62%;
+    max-height: 62%;
   }
   #projects {
     padding: 24px 12px 40px !important;
@@ -1298,4 +1313,183 @@ img {
   .stat {
     font-size: 32px !important;
   }
+}
+
+@media (max-width: 640px) {
+  /* Compact but clear single-row navbar */
+  header {
+    background: rgba(11, 15, 26, 0.96) !important;
+  }
+  .hdr {
+    flex-wrap: nowrap !important;
+    padding: 14px 12px !important;
+    gap: 4px !important;
+  }
+  .hdr > a {
+    font-size: 18px !important;
+    gap: 6px !important;
+    flex: 0 0 auto;
+  }
+  .nav {
+    flex-wrap: nowrap !important;
+    gap: 0 !important;
+  }
+  .nav a {
+    padding: 10px 6px !important;
+    font-size: 14px !important;
+    font-weight: 600;
+  }
+  .nav a:last-child {
+    padding: 10px 14px !important;
+    margin-left: 4px !important;
+  }
+  html {
+    scroll-padding-top: 72px;
+  }
+}
+
+@media (max-width: 400px) {
+  .hdr > a {
+    font-size: 15px !important;
+  }
+  .nav a {
+    padding: 8px 4px !important;
+    font-size: 12.5px !important;
+  }
+  .nav a:last-child {
+    padding: 8px 10px !important;
+    margin-left: 2px !important;
+  }
+}
+
+@media (min-width: 641px) {
+  .pls {
+    justify-content: center !important;
+  }
+}
+
+/* Cards are shown one below the other for now: stacking and collapse animations are switched off. */
+.cd {
+  position: static !important;
+  margin: 0 0 32px !important;
+}
+.cd-sh,
+.hd-in,
+.hd-t,
+.hd-s,
+.lg {
+  animation: none !important;
+}
+
+/* Mobile: company details and references sit at the bottom of each card */
+@media (max-width: 640px) {
+  .cd-side {
+    order: 1;
+    flex-basis: 100% !important;
+  }
+}
+
+/* Mobile: smaller, centred Codex and Claude pills */
+@media (max-width: 640px) {
+  .ai-pills {
+    justify-content: center;
+  }
+  .ai-pill {
+    min-height: 30px !important;
+    font-size: 12px !important;
+    padding: 0 12px 0 28px !important;
+    margin-left: 12px !important;
+  }
+  .ai-pill > span:first-child {
+    left: -13px !important;
+    width: 34px !important;
+    height: 34px !important;
+    border-width: 2px !important;
+  }
+  .ai-pill > span:first-child img {
+    max-width: 22px;
+    max-height: 22px;
+  }
+  .ai-pill > span:first-child img[src$='claude.png'] {
+    max-width: 100%;
+    max-height: 100%;
+  }
+}
+
+/* Mobile: centred nav links, profile links in a 2x2 grid */
+@media (max-width: 640px) {
+  .nav {
+    flex: 1 1 auto;
+  }
+  .nav a:first-child {
+    margin-left: auto !important;
+  }
+  .nav a:last-child {
+    margin-left: auto !important;
+  }
+  .pls {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 10px !important;
+  }
+  .pls .pl {
+    justify-content: center;
+    min-height: 36px !important;
+    font-size: 12.5px !important;
+    padding: 0 8px 0 26px !important;
+    margin-left: 14px !important;
+  }
+  .pls .pl > span:first-child {
+    left: -13px !important;
+    width: 36px !important;
+    height: 36px !important;
+  }
+}
+
+/* Hero call to action */
+.cta {
+  box-shadow:
+    0 0 0 4px rgba(122, 162, 255, 0.2),
+    0 12px 36px rgba(122, 162, 255, 0.45);
+  transition:
+    transform 0.18s ease,
+    filter 0.18s ease;
+}
+.cta:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+  text-decoration: none;
+}
+.cta:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 6px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cta {
+    animation: ctaGlow 2.4s ease-in-out infinite;
+  }
+}
+@keyframes ctaGlow {
+  50% {
+    box-shadow:
+      0 0 0 9px rgba(199, 146, 234, 0.14),
+      0 14px 48px rgba(199, 146, 234, 0.65);
+  }
+}
+
+/* Mobile: space out About, Experience and Skills */
+@media (max-width: 640px) {
+  .nav {
+    gap: 16px !important;
+  }
+}
+@media (max-width: 400px) {
+  .nav {
+    gap: 10px !important;
+  }
+}
+
+/* Breathing room around the hero call to action */
+.cta {
+  margin: 20px 0;
 }

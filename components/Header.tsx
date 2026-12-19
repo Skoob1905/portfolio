@@ -14,42 +14,27 @@ export default function Header() {
         <div
           className="hdr"
           style={{
-            maxWidth: '1120px',
+            maxWidth: '1280px',
             margin: '0 auto',
             padding: '12px 32px',
             display: 'flex',
             flexWrap: 'wrap',
             gap: '12px',
-            justifyContent: 'space-between',
+            justifyContent: 'flex-end',
             alignItems: 'center',
           }}
         >
-          <a
-            href="#home"
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: '10px',
-              fontFamily: "'Space Grotesk',sans-serif",
-              fontWeight: '700',
-              fontSize: '20px',
-              color: '#FFFFFF',
-            }}
-          >
-            <span style={{ fontFamily: "'JetBrains Mono',monospace", color: '#7AA2FF' }}>
-              {'</>'}
-            </span>
-            Joseph
-          </a>
           <nav
             className="nav"
-            style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '4px' }}
+            style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '20px' }}
           >
             <a href="#home">About</a>
             <a href="#projects">Experience</a>
             <a href="#skills">Skills</a>
             <a
-              href="#contact"
+              href="https://www.linkedin.com/in/josephmeyrick/"
+              target="_blank"
+              rel="noopener"
               style={{
                 background: '#7AA2FF',
                 color: '#0B0F1A',

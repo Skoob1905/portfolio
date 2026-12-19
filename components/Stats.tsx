@@ -4,7 +4,7 @@ export default function Stats() {
       <section style={{ background: '#16181D', color: '#FFFFFF', borderTop: '1px solid #2A2F3E' }}>
         <div
           style={{
-            maxWidth: '1120px',
+            maxWidth: '1280px',
             margin: '0 auto',
             padding: '32px 16px',
             display: 'grid',

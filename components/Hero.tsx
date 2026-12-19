@@ -91,7 +91,7 @@ export default function Hero() {
         <div
           style={{
             position: 'relative',
-            maxWidth: '1120px',
+            maxWidth: '1280px',
             margin: '0 auto',
             padding: '0 32px 24px',
             display: 'flex',
@@ -392,7 +392,7 @@ export default function Hero() {
                     <div
                       className="cl c9"
                       style={{
-                        width: '27ch',
+                        width: '36ch',
                         paddingLeft: '4ch',
                         height: '24px',
                         lineHeight: '24px',
@@ -402,19 +402,19 @@ export default function Hero() {
                         boxSizing: 'content-box',
                       }}
                     >
-                      <span style={{ color: '#C678DD' }}>{'return '}</span>
-                      <span style={{ color: '#61AFEF' }}>ship</span>
+                      <span style={{ color: '#C678DD' }}>{'const '}</span>
+                      <span style={{ color: '#E06C75' }}>{'tickets '}</span>
+                      <span style={{ color: '#56B6C2' }}>{'= '}</span>
+                      <span style={{ color: '#61AFEF' }}>{'createTickets'}</span>
                       <span style={{ color: '#ABB2BF' }}>{'('}</span>
-                      <span style={{ color: '#E06C75' }}>idea</span>
-                      <span style={{ color: '#ABB2BF' }}>{', '}</span>
-                      <span style={{ color: '#E06C75' }}>quality</span>
-                      <span style={{ color: '#ABB2BF' }}>);</span>
+                      <span style={{ color: '#E06C75' }}>{'idea'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{');'}</span>
                     </div>
                     <div
                       className="cl c10"
                       style={{
-                        width: '1ch',
-                        paddingLeft: '2ch',
+                        width: '28ch',
+                        paddingLeft: '4ch',
                         height: '24px',
                         lineHeight: '24px',
                         overflow: 'hidden',
@@ -423,44 +423,15 @@ export default function Hero() {
                         boxSizing: 'content-box',
                       }}
                     >
-                      <span style={{ color: '#ABB2BF' }}>{'}'}</span>
+                      <span style={{ color: '#61AFEF' }}>{'implementWithTests'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{'('}</span>
+                      <span style={{ color: '#E06C75' }}>{'tickets'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{');'}</span>
                     </div>
                     <div
                       className="cl c11"
                       style={{
-                        width: '1ch',
-                        height: '24px',
-                        lineHeight: '24px',
-                        overflow: 'hidden',
-                        whiteSpace: 'pre',
-                        borderRight: '2px solid transparent',
-                        boxSizing: 'content-box',
-                      }}
-                    >
-                      {' '}
-                    </div>
-                    <div
-                      className="cl c12"
-                      style={{
-                        width: '18ch',
-                        paddingLeft: '2ch',
-                        height: '24px',
-                        lineHeight: '24px',
-                        overflow: 'hidden',
-                        whiteSpace: 'pre',
-                        borderRight: '2px solid transparent',
-                        boxSizing: 'content-box',
-                      }}
-                    >
-                      <span style={{ color: '#61AFEF' }}>document</span>
-                      <span style={{ color: '#ABB2BF' }}>{'('}</span>
-                      <span style={{ color: '#E06C75' }}>system</span>
-                      <span style={{ color: '#ABB2BF' }}>{') {'}</span>
-                    </div>
-                    <div
-                      className="cl c13"
-                      style={{
-                        width: '34ch',
+                        width: '35ch',
                         paddingLeft: '4ch',
                         height: '24px',
                         lineHeight: '24px',
@@ -471,15 +442,15 @@ export default function Hero() {
                       }}
                     >
                       <span style={{ color: '#C678DD' }}>{'return '}</span>
-                      <span style={{ color: '#61AFEF' }}>writeDocs</span>
+                      <span style={{ color: '#E06C75' }}>{'this'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{'.'}</span>
+                      <span style={{ color: '#61AFEF' }}>{'beginWorkflow'}</span>
                       <span style={{ color: '#ABB2BF' }}>{'('}</span>
-                      <span style={{ color: '#E06C75' }}>system</span>
-                      <span style={{ color: '#ABB2BF' }}>{', '}</span>
-                      <span style={{ color: '#98C379' }}>{'"clear"'}</span>
-                      <span style={{ color: '#ABB2BF' }}>);</span>
+                      <span style={{ color: '#E06C75' }}>{'tickets'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{');'}</span>
                     </div>
                     <div
-                      className="cl c14"
+                      className="cl c12"
                       style={{
                         width: '1ch',
                         paddingLeft: '2ch',
@@ -494,7 +465,7 @@ export default function Hero() {
                       <span style={{ color: '#ABB2BF' }}>{'}'}</span>
                     </div>
                     <div
-                      className="cl c15"
+                      className="cl c13"
                       style={{
                         width: '1ch',
                         height: '24px',
@@ -508,9 +479,9 @@ export default function Hero() {
                       {' '}
                     </div>
                     <div
-                      className="cl c16"
+                      className="cl c14"
                       style={{
-                        width: '14ch',
+                        width: '24ch',
                         paddingLeft: '2ch',
                         height: '24px',
                         lineHeight: '24px',
@@ -520,15 +491,53 @@ export default function Hero() {
                         boxSizing: 'content-box',
                       }}
                     >
-                      <span style={{ color: '#61AFEF' }}>manage</span>
+                      <span style={{ color: '#61AFEF' }}>{'beginWorkflow'}</span>
                       <span style={{ color: '#ABB2BF' }}>{'('}</span>
-                      <span style={{ color: '#E06C75' }}>team</span>
+                      <span style={{ color: '#E06C75' }}>{'tickets'}</span>
                       <span style={{ color: '#ABB2BF' }}>{') {'}</span>
+                    </div>
+                    <div
+                      className="cl c15"
+                      style={{
+                        width: '32ch',
+                        paddingLeft: '4ch',
+                        height: '24px',
+                        lineHeight: '24px',
+                        overflow: 'hidden',
+                        whiteSpace: 'pre',
+                        borderRight: '2px solid transparent',
+                        boxSizing: 'content-box',
+                      }}
+                    >
+                      <span style={{ color: '#61AFEF' }}>{'collaborate'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{'('}</span>
+                      <span style={{ color: '#E06C75' }}>{'this'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{'.team, '}</span>
+                      <span style={{ color: '#E06C75' }}>{'tickets'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{');'}</span>
+                    </div>
+                    <div
+                      className="cl c16"
+                      style={{
+                        width: '33ch',
+                        paddingLeft: '4ch',
+                        height: '24px',
+                        lineHeight: '24px',
+                        overflow: 'hidden',
+                        whiteSpace: 'pre',
+                        borderRight: '2px solid transparent',
+                        boxSizing: 'content-box',
+                      }}
+                    >
+                      <span style={{ color: '#61AFEF' }}>{'reviewAndMentor'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{'('}</span>
+                      <span style={{ color: '#E06C75' }}>{'this'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{'.team, grow);'}</span>
                     </div>
                     <div
                       className="cl c17"
                       style={{
-                        width: '26ch',
+                        width: '31ch',
                         paddingLeft: '4ch',
                         height: '24px',
                         lineHeight: '24px',
@@ -539,12 +548,10 @@ export default function Hero() {
                       }}
                     >
                       <span style={{ color: '#C678DD' }}>{'return '}</span>
-                      <span style={{ color: '#61AFEF' }}>mentor</span>
+                      <span style={{ color: '#61AFEF' }}>{'mergeAndShip'}</span>
                       <span style={{ color: '#ABB2BF' }}>{'('}</span>
-                      <span style={{ color: '#E06C75' }}>team</span>
-                      <span style={{ color: '#ABB2BF' }}>{', '}</span>
-                      <span style={{ color: '#E06C75' }}>grow</span>
-                      <span style={{ color: '#ABB2BF' }}>);</span>
+                      <span style={{ color: '#E06C75' }}>{'this'}</span>
+                      <span style={{ color: '#ABB2BF' }}>{'.team);'}</span>
                     </div>
                     <div
                       className="cl c18"
@@ -639,8 +646,8 @@ export default function Hero() {
                   position: 'absolute',
                   right: '0',
                   top: '12px',
-                  width: '200px',
-                  height: '200px',
+                  width: '220px',
+                  height: '220px',
                   borderRadius: '50%',
                   padding: '6px',
                   boxSizing: 'border-box',
@@ -699,8 +706,12 @@ export default function Hero() {
               Harnessing AI tools to review, collaborate and deliver impact, shipping production
               code across every layer of the stack with:
             </p>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '14px 10px', paddingTop: '4px' }}>
+            <div
+              className="ai-pills"
+              style={{ display: 'flex', flexWrap: 'wrap', gap: '14px 10px', paddingTop: '4px' }}
+            >
               <span
+                className="ai-pill"
                 style={{
                   position: 'relative',
                   display: 'inline-flex',
@@ -750,6 +761,7 @@ export default function Hero() {
                 Codex
               </span>
               <span
+                className="ai-pill"
                 style={{
                   position: 'relative',
                   display: 'inline-flex',
@@ -810,30 +822,32 @@ export default function Hero() {
               architectures on Firebase. I love owning a product end to end and seeing it land in
               the hands of over a million people.
             </p>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '14px' }}>
+            <div
+              style={{
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                gap: '8px',
+              }}
+            >
               <a
-                href="#projects"
+                href="https://portal-dev.mds-ce.com/login?username=demo@mds.com&password=Payslips123"
+                target="_blank"
+                rel="noopener"
+                className="cta"
                 style={{
-                  background: '#7AA2FF',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '10px',
+                  background: 'linear-gradient(90deg,#7AA2FF 0%,#C792EA 100%)',
                   color: '#0B0F1A',
-                  padding: '14px 26px',
+                  padding: '18px 36px',
                   borderRadius: '999px',
-                  fontWeight: '600',
+                  fontSize: '18px',
+                  fontWeight: '700',
                 }}
               >
-                View my work
-              </a>
-              <a
-                href="#contact"
-                style={{
-                  border: '1.5px solid #E6E9F2',
-                  color: '#FFFFFF',
-                  padding: '12px 26px',
-                  borderRadius: '999px',
-                  fontWeight: '600',
-                }}
-              >
-                Get in touch
+                Explore the live demo <span aria-hidden="true">→</span>
               </a>
             </div>
           </div>

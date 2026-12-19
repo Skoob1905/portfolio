@@ -11,7 +11,7 @@ export default function PubMetrix() {
             marginBottom: '28px',
             background: 'linear-gradient(135deg,#0F1A14 0%,#070C09 100%)',
             color: '#F4ECD8',
-            border: '1px solid #7A6531',
+            border: '2px solid #7A6531',
             borderRadius: '20px',
             padding: '0 36px 36px',
             boxShadow: '0 -14px 36px rgba(0,0,0,.30),0 14px 34px rgba(0,0,0,.24)',
@@ -52,13 +52,14 @@ export default function PubMetrix() {
             <div style={{ minWidth: '0', color: '#F4ECD8' }}>
               <span className="hd-t">PubMetrix</span>
               <span className="hd-s" style={{ color: '#B9B09A' }}>
-                Media analytics platform
+                Bar management platform
               </span>
             </div>
           </div>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '36px', alignItems: 'flex-start' }}>
           <div
+            className="cd-side"
             style={{
               flex: '0 0 220px',
               maxWidth: '100%',
@@ -83,7 +84,6 @@ export default function PubMetrix() {
               </div>
               <div>59 Belgrave Gate</div>
               <div>Leicester, England, LE1 3HR</div>
-              <div>[Website]</div>
               <div>
                 <a
                   href="https://www.linkedin.com/company/pubmetrix-limted/home/"
@@ -107,51 +107,6 @@ export default function PubMetrix() {
                 </a>
               </div>
             </div>
-            <div
-              style={{
-                width: '100%',
-                borderTop: '1px solid #2E3A31',
-                paddingTop: '16px',
-                display: 'flex',
-                flexDirection: 'column',
-                gap: '16px',
-              }}
-            >
-              <div
-                style={{
-                  fontSize: '13px',
-                  fontWeight: '600',
-                  letterSpacing: '.06em',
-                  color: '#B9B09A',
-                }}
-              >
-                REFERENCES
-              </div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '2px', width: '100%' }}>
-                <div style={{ fontWeight: '600', fontSize: '16px' }}>[Reference 1 name]</div>
-                <div style={{ fontSize: '15px', color: '#B9B09A', lineHeight: '1.4' }}>
-                  [Position], PubMetrix Ltd
-                </div>
-                <a
-                  href="mailto:reference1@example.com"
-                  style={{ color: '#D6B25E', fontSize: '15px', overflowWrap: 'anywhere' }}
-                >
-                  [reference1@email.com]
-                </a>
-              </div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '2px', width: '100%' }}>
-                <div style={{ fontWeight: '600', fontSize: '16px' }}>[Reference 2 name]</div>
-                <div style={{ fontSize: '15px', color: '#B9B09A', lineHeight: '1.4' }}>
-                  [Position], PubMetrix Ltd
-                </div>
-                <a
-                  href="mailto:reference2@example.com"
-                  style={{ color: '#D6B25E', fontSize: '15px', overflowWrap: 'anywhere' }}
-                >
-                  [reference2@email.com]
-                </a>
-              </div>
-            </div>
           </div>
           <div
             style={{
@@ -162,88 +117,133 @@ export default function PubMetrix() {
               gap: '20px',
             }}
           >
-            <p style={{ margin: '0', fontSize: '17px', lineHeight: '1.6', color: '#E6D6A8' }}>
-              Architected responsive B2B media analytics web applications in React and TypeScript on
-              AWS. Reusable data-fetching and caching hooks cut redundant network requests by 40%,
-              and Cloudflare caching lowered latency by 30%.
-            </p>
             <div
               style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit,minmax(170px,1fr))',
-                gap: '20px',
-                padding: '18px 0',
-                borderTop: '1px solid #2E3A31',
-                borderBottom: '1px solid #2E3A31',
+                display: 'flex',
+                flexWrap: 'wrap',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: '8px 16px',
+                padding: '10px 16px',
+                background: 'rgba(201,162,75,.10)',
+                border: '1px solid #7A6531',
+                borderRadius: '12px',
               }}
             >
-              <div>
-                <div
-                  style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#B9B09A',
-                  }}
-                >
-                  TEAM SIZE
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#F4ECD8',
-                    lineHeight: '1.4',
-                  }}
-                >
-                  [X] people
-                </div>
+              <div
+                style={{
+                  fontSize: '12px',
+                  fontWeight: '600',
+                  letterSpacing: '.06em',
+                  color: '#B9B09A',
+                }}
+              >
+                VIDEO – PUBMETRIX
               </div>
-              <div>
-                <div
-                  style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#B9B09A',
-                  }}
-                >
-                  MY ROLE
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#F4ECD8',
-                    lineHeight: '1.4',
-                  }}
-                >
-                  ReactJS / TS Developer (contractor)
-                </div>
-              </div>
-              <div>
-                <div
-                  style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#B9B09A',
-                  }}
-                >
-                  YEAR WORKED
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#F4ECD8',
-                    lineHeight: '1.4',
-                  }}
-                >
-                  Nov 2022 – Feb 2024
-                </div>
-              </div>
+              <a
+                href="https://www.youtube.com/watch?v=qCf6KdhbQ0o"
+                target="_blank"
+                rel="noopener"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  background: '#C9A24B',
+                  color: '#0F1A14',
+                  fontWeight: '600',
+                  fontSize: '13px',
+                  padding: '6px 14px',
+                  borderRadius: '999px',
+                }}
+              >
+                Watch on YouTube <span aria-hidden="true">↗</span>
+              </a>
             </div>
+            <section
+              aria-label={'ReactJS / TS Developer (contractor)'}
+              style={{
+                background: 'rgba(255,255,255,.05)',
+                border: '1px solid #2E3A31',
+                borderRadius: '14px',
+                padding: '20px 22px',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '12px',
+              }}
+            >
+              <div
+                style={{
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  justifyContent: 'space-between',
+                  alignItems: 'baseline',
+                  gap: '4px 16px',
+                }}
+              >
+                <h3
+                  style={{
+                    margin: '0',
+                    fontFamily: "'Space Grotesk',sans-serif",
+                    fontSize: '22px',
+                    color: '#F4ECD8',
+                  }}
+                >
+                  {'ReactJS / TS Developer (contractor)'}
+                </h3>
+                <span style={{ fontSize: '14px', fontWeight: '600', color: '#B9B09A' }}>
+                  Nov 2022 – Feb 2024
+                </span>
+              </div>
+              <ul
+                style={{
+                  margin: '0',
+                  paddingLeft: '20px',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '8px',
+                  fontSize: '16px',
+                  lineHeight: '1.55',
+                  color: '#E6D6A8',
+                }}
+              >
+                <li>
+                  {
+                    'Designed and prototyped a Single Page Application (SPA), adhering to corporate branding and theme guidelines'
+                  }
+                </li>
+                <li>
+                  {
+                    'Developed and implemented the frontend of the app to create a responsive and user-friendly interface'
+                  }
+                </li>
+                <li>
+                  {
+                    'Configured and optimised networking architecture on AWS, using EC2, ECR and Amazon RDS with robust security measures'
+                  }
+                </li>
+                <li>
+                  {
+                    'Established DNS management with Cloudflare, enhancing site performance and security, with caching that lowered latency by 30%'
+                  }
+                </li>
+                <li>{'Planned and designed phase 2 of the networking architecture'}</li>
+                <li>
+                  {
+                    'Created custom hooks for efficient API data fetching, improving data handling and component reusability and cutting redundant network requests by 40%'
+                  }
+                </li>
+                <li>
+                  {
+                    'Authored comprehensive unit tests to ensure code reliability and maintain high-quality standards'
+                  }
+                </li>
+                <li>
+                  {
+                    'Maintained continuous client engagement through regular feedback loops, keeping the project aligned with client expectations and requirements'
+                  }
+                </li>
+              </ul>
+            </section>
             <div>
               <div
                 style={{

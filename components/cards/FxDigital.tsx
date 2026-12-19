@@ -12,8 +12,7 @@ export default function FxDigital() {
             marginBottom: '28px',
             background: 'linear-gradient(135deg,#240B52 0%,#12072B 100%)',
             color: '#FFFFFF',
-            border: '1px solid #8859FF',
-            borderTop: '6px solid #A778FF',
+            border: '2px solid #A778FF',
             borderRadius: '20px',
             padding: '0 36px 36px',
             boxShadow: '0 -14px 36px rgba(0,0,0,.30),0 14px 34px rgba(0,0,0,.24)',
@@ -45,8 +44,12 @@ export default function FxDigital() {
             </div>
           </div>
         </div>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '36px', alignItems: 'flex-start' }}>
+        <div
+          className="cd-body"
+          style={{ display: 'flex', flexWrap: 'wrap', gap: '36px', alignItems: 'flex-start' }}
+        >
           <div
+            className="cd-side"
             style={{
               flex: '0 0 220px',
               maxWidth: '100%',
@@ -205,89 +208,189 @@ export default function FxDigital() {
               gap: '20px',
             }}
           >
-            <p style={{ margin: '0', fontSize: '17px', lineHeight: '1.6', color: '#E9E0FF' }}>
-              Leading frontend and React / React Native architecture and delivery for
-              high-availability B2C streaming platforms serving over 1,000,000 active users.
-              AI-assisted workflows doubled merge request throughput, and the testing standards I
-              set reached over 85% coverage and cut regression defects by 40%.
-            </p>
             <div
               style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit,minmax(170px,1fr))',
-                gap: '20px',
-                padding: '18px 0',
-                borderTop: '1px solid rgba(255,255,255,.2)',
-                borderBottom: '1px solid rgba(255,255,255,.2)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'flex-start',
+                gap: '12px',
+                padding: '0 4px',
               }}
             >
-              <div>
+              <span
+                style={{
+                  fontFamily: "'Space Grotesk',sans-serif",
+                  fontSize: '32px',
+                  fontWeight: '700',
+                  lineHeight: '1',
+                  color: '#C9A9FF',
+                }}
+              >
+                1M+
+              </span>
+              <span
+                style={{
+                  fontSize: '13px',
+                  fontWeight: '600',
+                  letterSpacing: '.06em',
+                  color: '#CDBBFF',
+                }}
+              >
+                ACTIVE USERS
+              </span>
+            </div>
+            <div
+              className="roles"
+              style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}
+            >
+              <section
+                aria-label="Technical Frontend Lead"
+                style={{
+                  background: 'rgba(255,255,255,.07)',
+                  border: '1px solid rgba(205,187,255,.35)',
+                  borderRadius: '14px',
+                  padding: '20px 22px',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '12px',
+                }}
+              >
                 <div
                   style={{
-                    fontSize: '13px',
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    justifyContent: 'space-between',
+                    alignItems: 'baseline',
+                    gap: '4px 16px',
+                  }}
+                >
+                  <h3
+                    style={{
+                      margin: '0',
+                      fontFamily: "'Space Grotesk',sans-serif",
+                      fontSize: '22px',
+                      color: '#FFFFFF',
+                    }}
+                  >
+                    Technical Frontend Lead
+                  </h3>
+                  <span style={{ fontSize: '14px', fontWeight: '600', color: '#CDBBFF' }}>
+                    Jan 2026 – Oct 2026
+                  </span>
+                </div>
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '8px',
+                    fontSize: '14px',
                     fontWeight: '600',
-                    letterSpacing: '.06em',
                     color: '#CDBBFF',
                   }}
                 >
-                  TEAM SIZE
+                  <span aria-hidden="true">✦</span>Using AI to generate code faster and review MRs
+                  quicker boosting team productivity
                 </div>
-                <div
+                <ul
                   style={{
+                    margin: '0',
+                    paddingLeft: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
                     fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#FFFFFF',
-                    lineHeight: '1.4',
+                    lineHeight: '1.55',
+                    color: '#E9E0FF',
                   }}
                 >
-                  Squad of 6 engineers
-                </div>
-              </div>
-              <div>
+                  <li>
+                    Drove frontend and React / React Native architecture and delivery for
+                    high-availability B2C streaming platforms
+                  </li>
+                  <li>Spearheaded sprint demos, showcasing the squad’s delivered work</li>
+                  <li>
+                    Steered ticket refinement, shaping work so the squad could pick it up with
+                    confidence
+                  </li>
+                  <li>
+                    Delegated work across the squad, coaching and unblocking engineers along the way
+                  </li>
+                  <li>
+                    Raised testing standards to over 85% coverage, cutting regression defects by 40%
+                  </li>
+                </ul>
+              </section>
+              <section
+                aria-label="Frontend TypeScript Engineer"
+                style={{
+                  background: 'rgba(255,255,255,.04)',
+                  border: '1px solid rgba(205,187,255,.25)',
+                  borderRadius: '14px',
+                  padding: '20px 22px',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '12px',
+                }}
+              >
                 <div
                   style={{
-                    fontSize: '13px',
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    justifyContent: 'space-between',
+                    alignItems: 'baseline',
+                    gap: '4px 16px',
+                  }}
+                >
+                  <h3
+                    style={{
+                      margin: '0',
+                      fontFamily: "'Space Grotesk',sans-serif",
+                      fontSize: '22px',
+                      color: '#FFFFFF',
+                    }}
+                  >
+                    Frontend TypeScript Engineer
+                  </h3>
+                  <span style={{ fontSize: '14px', fontWeight: '600', color: '#CDBBFF' }}>
+                    Nov 2024 – Jan 2026 · Oct 2026 – Present
+                  </span>
+                </div>
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '8px',
+                    fontSize: '14px',
                     fontWeight: '600',
-                    letterSpacing: '.06em',
                     color: '#CDBBFF',
                   }}
                 >
-                  MY ROLE
+                  <span aria-hidden="true">✦</span>Using AI to generate code faster and review MRs
+                  quicker boosting team productivity
                 </div>
-                <div
+                <ul
                   style={{
+                    margin: '0',
+                    paddingLeft: '20px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
                     fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#FFFFFF',
-                    lineHeight: '1.4',
+                    lineHeight: '1.55',
+                    color: '#E9E0FF',
                   }}
                 >
-                  Technical Project Lead (React / React Native), previously Frontend TypeScript
-                  Engineer
-                </div>
-              </div>
-              <div>
-                <div
-                  style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#CDBBFF',
-                  }}
-                >
-                  YEAR WORKED
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#FFFFFF',
-                    lineHeight: '1.4',
-                  }}
-                >
-                  Nov 2024 – Present
-                </div>
-              </div>
+                  <li>
+                    Built React / React Native and LightningJS frontends for B2C streaming platforms
+                    serving over 1,000,000 active users
+                  </li>
+                  <li>Created high-end frontend components built to the spec of each ticket</li>
+                  <li>Wrote thorough tests, keeping strong test coverage on everything shipped</li>
+                  <li>Produced well-written documentation alongside the code</li>
+                  <li>Provided clear evidence of completed work on every ticket</li>
+                  <li>AI-assisted workflows doubled merge request throughput</li>
+                </ul>
+              </section>
             </div>
             <div>
               <div

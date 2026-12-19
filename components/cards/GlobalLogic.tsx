@@ -9,8 +9,7 @@ export default function GlobalLogic() {
           marginBottom: '0',
           background: '#F2F2F2',
           color: '#111111',
-          border: '1px solid #D9D9D9',
-          borderTop: '6px solid #FF6A13',
+          border: '2px solid #FF6A13',
           borderRadius: '20px',
           padding: '0 36px 36px',
           boxShadow: '0 -14px 36px rgba(0,0,0,.30),0 14px 34px rgba(0,0,0,.24)',
@@ -53,13 +52,14 @@ export default function GlobalLogic() {
             <div style={{ minWidth: '0', color: '#111111' }}>
               <span className="hd-t">{'GlobalLogic UK&I'}</span>
               <span className="hd-s" style={{ color: '#4D4D4D' }}>
-                Enterprise frontend for bp
+                Business management platforms
               </span>
             </div>
           </div>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '36px', alignItems: 'flex-start' }}>
           <div
+            className="cd-side"
             style={{
               flex: '0 0 220px',
               maxWidth: '100%',
@@ -121,51 +121,6 @@ export default function GlobalLogic() {
                 </a>
               </div>
             </div>
-            <div
-              style={{
-                width: '100%',
-                borderTop: '1px solid #D0D0D0',
-                paddingTop: '16px',
-                display: 'flex',
-                flexDirection: 'column',
-                gap: '16px',
-              }}
-            >
-              <div
-                style={{
-                  fontSize: '13px',
-                  fontWeight: '600',
-                  letterSpacing: '.06em',
-                  color: '#4D4D4D',
-                }}
-              >
-                REFERENCES
-              </div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '2px', width: '100%' }}>
-                <div style={{ fontWeight: '600', fontSize: '16px' }}>[Reference 1 name]</div>
-                <div style={{ fontSize: '15px', color: '#4D4D4D', lineHeight: '1.4' }}>
-                  {'[Position], GlobalLogic UK&I'}
-                </div>
-                <a
-                  href="mailto:reference1@example.com"
-                  style={{ fontSize: '15px', overflowWrap: 'anywhere', color: '#C2410C' }}
-                >
-                  [reference1@email.com]
-                </a>
-              </div>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '2px', width: '100%' }}>
-                <div style={{ fontWeight: '600', fontSize: '16px' }}>[Reference 2 name]</div>
-                <div style={{ fontSize: '15px', color: '#4D4D4D', lineHeight: '1.4' }}>
-                  {'[Position], GlobalLogic UK&I'}
-                </div>
-                <a
-                  href="mailto:reference2@example.com"
-                  style={{ fontSize: '15px', overflowWrap: 'anywhere', color: '#C2410C' }}
-                >
-                  [reference2@email.com]
-                </a>
-              </div>
-            </div>
           </div>
           <div
             style={{
@@ -176,89 +131,96 @@ export default function GlobalLogic() {
               gap: '20px',
             }}
           >
-            <p style={{ margin: '0', fontSize: '17px', lineHeight: '1.6', color: '#2B2B2B' }}>
-              Delivered scalable B2B enterprise frontend solutions for bp in cross-functional agile
-              squads, owning features end to end through Azure DevOps pipelines. Cut re-render
-              overhead by 25% and wrote BDD and unit test suites. Winner of the David Foreman Award
-              for Excellence in Consultancy, given to one consultant a year.
-            </p>
-            <div
+            <section
+              aria-label={'Software Delivery Consultant'}
               style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit,minmax(170px,1fr))',
-                gap: '20px',
-                padding: '18px 0',
-                borderTop: '1px solid #D0D0D0',
-                borderBottom: '1px solid #D0D0D0',
+                background: 'rgba(255,255,255,.6)',
+                border: '1px solid #D0D0D0',
+                borderRadius: '14px',
+                padding: '20px 22px',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '12px',
               }}
             >
-              <div>
-                <div
+              <div
+                style={{
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  justifyContent: 'space-between',
+                  alignItems: 'baseline',
+                  gap: '4px 16px',
+                }}
+              >
+                <h3
                   style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#4D4D4D',
-                  }}
-                >
-                  TEAM SIZE
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
+                    margin: '0',
+                    fontFamily: "'Space Grotesk',sans-serif",
+                    fontSize: '22px',
                     color: '#111111',
-                    lineHeight: '1.4',
                   }}
                 >
-                  Cross-functional agile squads
-                </div>
-              </div>
-              <div>
-                <div
-                  style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#4D4D4D',
-                  }}
-                >
-                  MY ROLE
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#111111',
-                    lineHeight: '1.4',
-                  }}
-                >
-                  {'Software Delivery Consultant / ReactJS & TS Developer'}
-                </div>
-              </div>
-              <div>
-                <div
-                  style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#4D4D4D',
-                  }}
-                >
-                  YEAR WORKED
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#111111',
-                    lineHeight: '1.4',
-                  }}
-                >
+                  {'Software Delivery Consultant'}
+                </h3>
+                <span style={{ fontSize: '14px', fontWeight: '600', color: '#4D4D4D' }}>
                   Sep 2021 – Aug 2023
-                </div>
+                </span>
               </div>
-            </div>
+              <ul
+                style={{
+                  margin: '0',
+                  paddingLeft: '20px',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '8px',
+                  fontSize: '16px',
+                  lineHeight: '1.55',
+                  color: '#2B2B2B',
+                }}
+              >
+                <li>
+                  {
+                    'Implemented efficient state management across B2B enterprise frontends for bp, cutting re-render overhead by 25%'
+                  }
+                </li>
+                <li>
+                  {
+                    'Developed custom hooks for tasks like API data fetching to streamline processes'
+                  }
+                </li>
+                <li>
+                  {
+                    'Collaborated effectively as an Agile team member, participating in fortnightly sprints'
+                  }
+                </li>
+                <li>{'Confidently presented progress and outcomes during sprint reviews'}</li>
+                <li>
+                  {
+                    'Conducted behaviour-driven development (BDD) tests using React Testing Library for high-quality assurance'
+                  }
+                </li>
+                <li>
+                  {
+                    'Engaged in regular peer programming reviews and 3 Amigo sessions to foster collaborative development'
+                  }
+                </li>
+                <li>
+                  {
+                    'Used Azure DevOps (ADO) for comprehensive workflow management, including repos, retrospectives, wikis and pipelines'
+                  }
+                </li>
+                <li>
+                  {
+                    'Created clear and concise documentation using Markdown to facilitate easy understanding and knowledge sharing'
+                  }
+                </li>
+                <li>
+                  {
+                    'Winner of the David Foreman Award for Excellence in Consultancy, given to one consultant a year'
+                  }
+                </li>
+              </ul>
+            </section>
             <div>
               <div
                 style={{
@@ -337,6 +299,17 @@ export default function GlobalLogic() {
                   }}
                 >
                   BDD
+                </span>
+                <span
+                  style={{
+                    fontSize: '13px',
+                    padding: '5px 12px',
+                    border: '1px solid #FF6A13',
+                    borderRadius: '999px',
+                    color: '#2B2B2B',
+                  }}
+                >
+                  Markdown
                 </span>
               </div>
             </div>

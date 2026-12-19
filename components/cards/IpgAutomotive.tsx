@@ -12,8 +12,7 @@ export default function IpgAutomotive() {
             marginBottom: '28px',
             background: '#DFE8F0',
             color: '#141414',
-            border: '1px solid #B8C9D9',
-            borderTop: '6px solid #FFAF2C',
+            border: '2px solid #FFAF2C',
             borderRadius: '20px',
             padding: '0 36px 36px',
             boxShadow: '0 -14px 36px rgba(0,0,0,.30),0 14px 34px rgba(0,0,0,.24)',
@@ -60,6 +59,7 @@ export default function IpgAutomotive() {
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '36px', alignItems: 'flex-start' }}>
           <div
+            className="cd-side"
             style={{
               flex: '0 0 220px',
               maxWidth: '100%',
@@ -218,89 +218,91 @@ export default function IpgAutomotive() {
               gap: '20px',
             }}
           >
-            <p style={{ margin: '0', fontSize: '17px', lineHeight: '1.6', color: '#2B2F34' }}>
-              Engineered enterprise B2B simulation web platforms and full-stack TypeScript API
-              services with React Remix and Node.js. Shipped 20+ REST endpoints with server-side
-              rendering, cut First Contentful Paint by 45%, and built a library of 40+ accessible
-              Material UI components.
-            </p>
-            <div
+            <section
+              aria-label={'Full Stack TypeScript Engineer'}
               style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit,minmax(170px,1fr))',
-                gap: '20px',
-                padding: '18px 0',
-                borderTop: '1px solid #B8C9D9',
-                borderBottom: '1px solid #B8C9D9',
+                background: 'rgba(255,255,255,.55)',
+                border: '1px solid #B8C9D9',
+                borderRadius: '14px',
+                padding: '20px 22px',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '12px',
               }}
             >
-              <div>
-                <div
+              <div
+                style={{
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  justifyContent: 'space-between',
+                  alignItems: 'baseline',
+                  gap: '4px 16px',
+                }}
+              >
+                <h3
                   style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#464A4F',
-                  }}
-                >
-                  TEAM SIZE
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
+                    margin: '0',
+                    fontFamily: "'Space Grotesk',sans-serif",
+                    fontSize: '22px',
                     color: '#141414',
-                    lineHeight: '1.4',
                   }}
                 >
-                  [X] people
-                </div>
-              </div>
-              <div>
-                <div
-                  style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#464A4F',
-                  }}
-                >
-                  MY ROLE
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#141414',
-                    lineHeight: '1.4',
-                  }}
-                >
-                  Full Stack TypeScript Engineer (React Remix)
-                </div>
-              </div>
-              <div>
-                <div
-                  style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#464A4F',
-                  }}
-                >
-                  YEAR WORKED
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#141414',
-                    lineHeight: '1.4',
-                  }}
-                >
+                  {'Full Stack TypeScript Engineer'}
+                </h3>
+                <span style={{ fontSize: '14px', fontWeight: '600', color: '#464A4F' }}>
                   Aug 2023 – Aug 2024
-                </div>
+                </span>
               </div>
-            </div>
+              <ul
+                style={{
+                  margin: '0',
+                  paddingLeft: '20px',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '8px',
+                  fontSize: '16px',
+                  lineHeight: '1.55',
+                  color: '#2B2F34',
+                }}
+              >
+                <li>
+                  <strong>{'API & Service Architecture:'}</strong>
+                  {
+                    ' Designed and implemented robust RESTful APIs (20+ endpoints) to ensure seamless data flow and deliver highly responsive UIs, using Server-Side Rendering (SSR) for optimal performance and a 45% faster First Contentful Paint.'
+                  }
+                </li>
+                <li>
+                  <strong>{'Database & Data Management:'}</strong>
+                  {
+                    ' Used Mongoose for efficient MongoDB database design, query management and data consistency.'
+                  }
+                </li>
+                <li>
+                  <strong>{'Frontend Component Architecture:'}</strong>
+                  {
+                    ' Crafted reusable, accessible and scalable UI components, a library of 40+, using the Material UI (MUI) component library.'
+                  }
+                </li>
+                <li>
+                  <strong>{'Testing & Quality Assurance:'}</strong>
+                  {
+                    ' Wrote thorough unit and integration tests using Vitest to maintain high code reliability and prevent regressions.'
+                  }
+                </li>
+                <li>
+                  <strong>{'CI/CD & Deployment Automation:'}</strong>
+                  {
+                    ' Created and managed automated deployment scripts for continuous integration and delivery using GitHub Actions, publishing release packages to NPM.'
+                  }
+                </li>
+                <li>
+                  <strong>{'Documentation & Code Governance:'}</strong>
+                  {
+                    ' Documented functions and APIs comprehensively using jsDoc and apiDoc, and conducted detailed peer code reviews on GitHub to enforce architectural standards.'
+                  }
+                </li>
+              </ul>
+            </section>
             <div>
               <div
                 style={{
@@ -390,6 +392,28 @@ export default function IpgAutomotive() {
                   }}
                 >
                   GitHub Actions
+                </span>
+                <span
+                  style={{
+                    fontSize: '13px',
+                    padding: '5px 12px',
+                    border: '1px solid #5E8AB4',
+                    borderRadius: '999px',
+                    color: '#2B2F34',
+                  }}
+                >
+                  NPM
+                </span>
+                <span
+                  style={{
+                    fontSize: '13px',
+                    padding: '5px 12px',
+                    border: '1px solid #5E8AB4',
+                    borderRadius: '999px',
+                    color: '#2B2F34',
+                  }}
+                >
+                  jsDoc / apiDoc
                 </span>
               </div>
             </div>

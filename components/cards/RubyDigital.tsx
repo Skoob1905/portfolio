@@ -11,8 +11,7 @@ export default function RubyDigital() {
             top: '168px',
             marginBottom: '28px',
             background: '#FFFFFF',
-            border: '1px solid #E2DED3',
-            borderTop: '6px solid #D1242F',
+            border: '2px solid #D1242F',
             borderRadius: '20px',
             padding: '0 36px 36px',
             boxShadow: '0 -14px 36px rgba(0,0,0,.30),0 14px 34px rgba(0,0,0,.24)',
@@ -47,22 +46,23 @@ export default function RubyDigital() {
                 }}
               >
                 <img
-                  src="/images/ruby-digital.png"
-                  alt="Ruby Digital Services logo"
+                  src="/images/mds.png"
+                  alt="MDS Construction & Engineering logo"
                   style={{ width: '100%', height: 'auto', display: 'block' }}
                 />
               </div>
             </div>
             <div style={{ minWidth: '0', color: '#16181D' }}>
-              <span className="hd-t">Ruby Digital</span>
+              <span className="hd-t">MDS Constructions</span>
               <span className="hd-s" style={{ color: '#4A4F5C' }}>
-                Serverless Payslip SaaS
+                Employee Document & Payslips platform
               </span>
             </div>
           </div>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '36px', alignItems: 'flex-start' }}>
           <div
+            className="cd-side"
             style={{
               flex: '0 0 220px',
               maxWidth: '100%',
@@ -83,12 +83,10 @@ export default function RubyDigital() {
               }}
             >
               <div style={{ fontWeight: '600', fontSize: '16px', color: '#16181D' }}>
-                Ruby Digital
+                {'MDS Construction & Engineering'}
               </div>
-              <div>East Acton</div>
-              <div>London</div>
-              <div>[Website]</div>
-              <div>[LinkedIn]</div>
+              <div>Unit G12A, Chadwell Heath Industrial Park</div>
+              <div>RM8 1SL</div>
             </div>
           </div>
           <div
@@ -100,62 +98,6 @@ export default function RubyDigital() {
               gap: '20px',
             }}
           >
-            <div
-              style={{
-                display: 'flex',
-                flexWrap: 'wrap',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                gap: '12px 24px',
-                padding: '16px 20px',
-                background: '#FFF4F4',
-                border: '1px solid #F0C9CC',
-                borderRadius: '14px',
-                boxShadow: '0 8px 22px rgba(209,36,47,.10)',
-              }}
-            >
-              <div
-                style={{
-                  fontSize: '13px',
-                  fontWeight: '600',
-                  letterSpacing: '.06em',
-                  color: '#8A1C25',
-                }}
-              >
-                LIVE DEMO – DEV PORTAL
-              </div>
-              <div
-                style={{
-                  display: 'flex',
-                  flexDirection: 'column',
-                  alignItems: 'flex-start',
-                  gap: '6px',
-                }}
-              >
-                <a
-                  href="https://portal-dev.mds-ce.com/"
-                  target="_blank"
-                  rel="noopener"
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '8px',
-                    background: '#D1242F',
-                    color: '#FFFFFF',
-                    fontWeight: '600',
-                    fontSize: '15px',
-                    padding: '10px 18px',
-                    borderRadius: '999px',
-                  }}
-                >
-                  {'Open the portal '}
-                  <span aria-hidden="true">{'↗'}</span>
-                </a>
-                <div style={{ fontSize: '12.5px', lineHeight: '1.4', color: '#6B4A4D' }}>
-                  Username and password must be requested
-                </div>
-              </div>
-            </div>
             <div
               style={{
                 display: 'flex',
@@ -187,88 +129,124 @@ export default function RubyDigital() {
                 ACTIVE USERS
               </span>
             </div>
-            <p style={{ margin: '0', fontSize: '17px', lineHeight: '1.6', color: '#3A3F4B' }}>
-              Independently architected, built and deployed a multitenant B2B/B2C Staff Registration
-              and Payslips platform for 500+ active users. Cut initial page load by 60%, ran
-              serverless microservices at 99.9% uptime and built dual-environment CI/CD pipelines.
-            </p>
-            <div
-              style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit,minmax(170px,1fr))',
-                gap: '20px',
-                padding: '18px 0',
-                borderTop: '1px solid #E2DED3',
-                borderBottom: '1px solid #E2DED3',
-              }}
-            >
-              <div>
-                <div
+            <div style={{ display: 'flex', justifyContent: 'center' }}>
+              <div
+                style={{
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'flex-start',
+                  gap: '6px',
+                }}
+              >
+                <a
+                  href="https://portal-dev.mds-ce.com/login?username=demo@mds.com&password=Payslips123"
+                  target="_blank"
+                  rel="noopener"
+                  className="pl"
                   style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#4A4F5C',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '8px',
+                    background: '#D1242F',
+                    color: '#FFFFFF',
+                    fontWeight: '700',
+                    fontSize: '17px',
+                    padding: '15px 32px',
+                    margin: '8px 0',
+                    boxShadow: '0 0 0 4px rgba(209,36,47,.18), 0 10px 28px rgba(209,36,47,.45)',
+                    borderRadius: '999px',
                   }}
                 >
-                  TEAM SIZE
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#16181D',
-                    lineHeight: '1.4',
-                  }}
-                >
-                  Solo build
-                </div>
-              </div>
-              <div>
-                <div
-                  style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#4A4F5C',
-                  }}
-                >
-                  MY ROLE
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#16181D',
-                    lineHeight: '1.4',
-                  }}
-                >
-                  Full Stack Serverless Developer (self-employed contractor)
-                </div>
-              </div>
-              <div>
-                <div
-                  style={{
-                    fontSize: '13px',
-                    fontWeight: '600',
-                    letterSpacing: '.06em',
-                    color: '#4A4F5C',
-                  }}
-                >
-                  YEAR WORKED
-                </div>
-                <div
-                  style={{
-                    fontSize: '16px',
-                    marginTop: '4px',
-                    color: '#16181D',
-                    lineHeight: '1.4',
-                  }}
-                >
-                  Mar 2026 – Present
-                </div>
+                  {'Explore the live demo'}
+                </a>
               </div>
             </div>
+
+            <section
+              aria-label={'Full Stack Serverless Developer'}
+              style={{
+                background: 'rgba(22,24,29,.04)',
+                border: '1px solid #E2DED3',
+                borderRadius: '14px',
+                padding: '20px 22px',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '12px',
+              }}
+            >
+              <div
+                style={{
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  justifyContent: 'space-between',
+                  alignItems: 'baseline',
+                  gap: '4px 16px',
+                }}
+              >
+                <h3
+                  style={{
+                    margin: '0',
+                    fontFamily: "'Space Grotesk',sans-serif",
+                    fontSize: '22px',
+                    color: '#16181D',
+                  }}
+                >
+                  {'Full Stack Serverless Developer'}
+                </h3>
+                <span style={{ fontSize: '14px', fontWeight: '600', color: '#4A4F5C' }}>
+                  Mar 2026 – Present
+                </span>
+              </div>
+              <ul
+                style={{
+                  margin: '0',
+                  paddingLeft: '20px',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '8px',
+                  fontSize: '16px',
+                  lineHeight: '1.55',
+                  color: '#3A3F4B',
+                }}
+              >
+                <li>
+                  <strong>{'CI/CD & Environments:'}</strong>
+                  {
+                    ' Created two separate environments (pre-prod and prod) with automated secrets management, separate databases and backends, and built dual-environment CI/CD pipelines.'
+                  }
+                </li>
+                <li>
+                  <strong>{'Serverless Backend Architecture:'}</strong>
+                  {
+                    ' Built and deployed scalable serverless microservices using Google Firebase (Functions, Hosting and Storage) to achieve high availability (99.9% uptime) with zero server management overhead across dev and production environments for live UAT.'
+                  }
+                </li>
+                <li>
+                  <strong>{'Email Automation & Campaigns:'}</strong>
+                  {
+                    ' Configured secure SMTP credentials and automated custom email triggers via cloud functions for transactional messaging and user notifications.'
+                  }
+                </li>
+                <li>
+                  <strong>{'Testing & Reliability:'}</strong>
+                  {
+                    ' Implemented automated test coverage for cloud functions and frontend UI components to ensure seamless end-to-end data pipelines.'
+                  }
+                </li>
+                <li>
+                  <strong>{'Search & Data Querying:'}</strong>
+                  {
+                    ' Integrated Algolia for high-speed, dynamic indexing and fast full-text data querying across the application, creating replica indices for each collection in the NoSQL DB.'
+                  }
+                </li>
+                <li>
+                  <strong>{'Modern Frontend Stack:'}</strong>
+                  {
+                    ' Developed responsive, fast-loading user interfaces using Vite, TypeScript and React to optimise developer workflow and build performance, cutting initial page load by 60%.'
+                  }
+                </li>
+              </ul>
+            </section>
             <div>
               <div
                 style={{
@@ -324,17 +302,6 @@ export default function RubyDigital() {
                     color: '#3A3F4B',
                   }}
                 >
-                  Node.js
-                </span>
-                <span
-                  style={{
-                    fontSize: '13px',
-                    padding: '5px 12px',
-                    border: '1px solid #CFCABD',
-                    borderRadius: '999px',
-                    color: '#3A3F4B',
-                  }}
-                >
                   Firebase Functions
                 </span>
                 <span
@@ -357,7 +324,29 @@ export default function RubyDigital() {
                     color: '#3A3F4B',
                   }}
                 >
+                  Firebase Storage
+                </span>
+                <span
+                  style={{
+                    fontSize: '13px',
+                    padding: '5px 12px',
+                    border: '1px solid #CFCABD',
+                    borderRadius: '999px',
+                    color: '#3A3F4B',
+                  }}
+                >
                   Algolia
+                </span>
+                <span
+                  style={{
+                    fontSize: '13px',
+                    padding: '5px 12px',
+                    border: '1px solid #CFCABD',
+                    borderRadius: '999px',
+                    color: '#3A3F4B',
+                  }}
+                >
+                  SMTP
                 </span>
                 <span
                   style={{
